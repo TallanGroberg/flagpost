@@ -1,0 +1,8 @@
+services:
+  flagpost:
+    build: .
+    ports:
+      - "8080:8080"
+    # Allocation is operator configuration, set here or by flag, never
+    # through the API. 5000 basis points is a 50/50 split.
+    command: ["-addr", ":8080", "-allocation", "5000"]
